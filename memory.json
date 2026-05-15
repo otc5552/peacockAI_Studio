@@ -1,0 +1,12 @@
+{
+  "user_name": "د. مصطفى فرغلي",
+  "created_at": "2026-05-07 15:01:57.150347",
+  "sessions": [],
+  "preferences": {
+    "language": "ar",
+    "default_model": "qwen2.5-coder:14b",
+    "theme": "light"
+  },
+  "projects": [],
+  "code_history": []
+}
